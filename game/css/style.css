@@ -1,0 +1,17 @@
+/* PEARL PLUNGE — page chrome around the canvas. The game itself is drawn
+   on the canvas; this file only centres it on a dark sea floor. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #020a12;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+canvas {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  cursor: crosshair;
+}
